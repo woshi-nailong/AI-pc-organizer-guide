@@ -2,7 +2,13 @@
 
 [中文](README.md)
 
-> A practical handbook for directing AI agents to organize computer storage. Born from a real 1.5-day cleanup: C drive from 97% full to 78% healthy, ~220G freed, zero accidents.
+![License](https://img.shields.io/badge/license-CC%20BY--SA%204.0-lightgrey)
+
+> **Not another cleanup tool — a practical handbook that puts an AI agent to work.** Direct an AI agent to organize your computer storage. Born from a real 1.5-day cleanup: 220G freed, zero accidents.
+
+---
+
+**Files scattered across drives, new software piling into the system drive, downloads mixed with documents, cleaned once and messy again — the problem isn't too many files, it's a chaotic storage structure.** Cleanup tools only classify files; they can't fix that. This guide teaches an AI agent to rebuild order on your computer — and keep the mess from coming back.
 
 ---
 
@@ -56,10 +62,27 @@ Starter prompt:
 
 ## Proven Numbers
 
-- C drive free: 8.9G (97% full, red light) → 56G (78%)
-- Total freed: ≈ 220 GB
-- All-drive free ratio: from 3% minimum to ≥28% on every drive
-- Zero accidents throughout (recycle-bin-first deletion, manifest confirmation, five-step closed loop)
+> **1.5 days · 220 GB · zero accidents**
+> C drive free: 8.9G (97% full, red light) → 56G (78%)
+> All-drive free ratio: from 3% minimum to ≥28% on every drive
+> Zero accidents throughout (recycle-bin-first deletion, manifest confirmation, five-step closed loop)
+
+## FAQ
+
+**Q: I have no technical background. Can I use this?**
+Yes. All you need is an AI agent and a markdown viewer. You only do three things: approve manifests, click buttons as guided, and enter passwords.
+
+**Q: How is this different from cleanup tools?**
+Cleanup tools only classify, rename, and dedupe. Uninstalling software, fixing paths, migrating data, building lasting systems — they can't do that; an AI agent can. See the comparison table above.
+
+**Q: Does it cost money?**
+This guide is free and open source (CC BY-SA 4.0). Using an AI agent itself depends on the product you choose (Claude Code, Codex, Doubao Work each have free and paid tiers).
+
+**Q: Will the AI delete my files by mistake?**
+The guide enforces red lines: recycle-bin-first deletion, manifest confirmed by you before every batch, verify before deleting sources, logged and reversible. Proven: 1.5 days, zero accidents.
+
+**Q: Windows only?**
+The methodology is universal (any OS, any AI). The pitfall list is based on Windows field experience.
 
 ## License
 
@@ -68,3 +91,7 @@ Starter prompt:
 ## Contributing
 
 Contributions welcome: new pitfalls, scenario adaptations, or translations. Please keep the tone consistent with the main guide — methodology-first, case-validated, immediately actionable.
+
+---
+
+**If this guide helped you, give it a Star ⭐ and help more people escape their chaotic hard drives.**
