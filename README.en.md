@@ -3,6 +3,8 @@
 [中文](README.md)
 
 ![License](https://img.shields.io/badge/license-CC%20BY--SA%204.0-lightgrey)
+![GitHub stars](https://img.shields.io/github/stars/woshi-nailong/AI-pc-organizer-guide?style=social)
+![Last commit](https://img.shields.io/github/last-commit/woshi-nailong/AI-pc-organizer-guide)
 
 > **Not another cleanup tool — a practical handbook that puts an AI agent to work.** Direct an AI agent to organize your computer storage. Born from a real 1.5-day cleanup: 220G freed, zero accidents.
 

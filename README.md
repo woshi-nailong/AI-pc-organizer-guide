@@ -3,6 +3,8 @@
 [English](README.en.md)
 
 ![License](https://img.shields.io/badge/license-CC%20BY--SA%204.0-lightgrey)
+![GitHub stars](https://img.shields.io/github/stars/woshi-nailong/AI-pc-organizer-guide?style=social)
+![Last commit](https://img.shields.io/github/last-commit/woshi-nailong/AI-pc-organizer-guide)
 
 > **不是又一个清理工具，而是一份让 AI 干活的实战手册。** 指挥 AI agent 整理电脑存储——源自一次真实的 1.5 天实战：释放 220G，全程零事故。
 
