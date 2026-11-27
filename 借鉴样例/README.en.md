@@ -10,7 +10,7 @@
 |---|---|---|
 | [下载暂存区/CLAUDE.md](下载暂存区/CLAUDE.md) | Phase 5 · 5.2 staging area | `<staging drive>:\Downloads\CLAUDE.md` — say "organize the staging area" to trigger sorting |
 | [下载暂存区/.claude/settings.json](下载暂存区/.claude/settings.json) | Phase 5 · 5.2 (companion) | `<staging drive>:\Downloads\.claude\settings.json` — read-only permission allowlist to prevent accidental deletion |
-| [管理中枢/本机制度速查.md](管理中枢/本机制度速查.md) | Phase 5 · 5.1 management hub | `<system drive>:\计算机管理\` — drive roles, staging rules, inspection checklist, forbidden actions |
+| [管理中枢/计算机存储规范.md](管理中枢/计算机存储规范.md) | Phase 5 · 5.1 management hub | `<system drive>:\计算机管理\` — drive roles, staging rules, inspection checklist, forbidden actions |
 | [管理中枢/计算机存储结构.md](管理中枢/计算机存储结构.md) | Phase 1 · 1.2~1.5 read-only inventory | `<system drive>:\计算机管理\计算机存储结构\` — four-drive structure overview sample |
 
 ## Usage
