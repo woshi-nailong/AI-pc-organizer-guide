@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Glob",
+      "Grep",
+      "Bash(ls:*)",
+      "Bash(find:*)",
+      "Bash(df:*)",
+      "Bash(powershell -NoProfile -Command Get-ChildItem:*)",
+      "Bash(powershell -NoProfile -Command Get-FileHash:*)",
+      "Bash(powershell -NoProfile -Command Test-Path:*)"
+    ],
+    "deny": [
+      "Bash(rm -rf:*)",
+      "Bash(Remove-Item -Recurse -Force:*)"
+    ]
+  }
+}
